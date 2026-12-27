@@ -20,7 +20,7 @@ public static class UserErrors
         "Ваш аккаунт заблокирован."
     );
 
-    public static readonly Error InvalidConfiramationToken = Error.NotFound(
+    public static readonly Error InvalidConfirmationToken = Error.NotFound(
         "invalid_confirmation_token",
         "Ссылка для подтверждения недействительна."
     );
