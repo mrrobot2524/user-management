@@ -11,7 +11,7 @@ public interface IUserRepository
     Task<IReadOnlyList<User>> ListAsync(CancellationToken cancellationToken);
     Task<bool> TryAddAsync(User user, CancellationToken cancellationToken);
     Task SaveChangesAsync(CancellationToken cancellationToken);
-    Task<int> SetBlockedAsync(IReadOnlyCollection<Guid> ids, bool IsBlocked, CancellationToken cancellationToken);
+    Task<int> SetBlockedAsync(IReadOnlyCollection<Guid> ids, bool isBlocked, CancellationToken cancellationToken);
     Task<int> DeleteAsync(IReadOnlyCollection<Guid> ids, CancellationToken cancellationToken);
     Task<int> DeleteUnverifiedAsync(CancellationToken cancellationToken);
 }
