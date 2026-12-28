@@ -1,10 +1,18 @@
 import { createBrowserRouter, Navigate } from "react-router";
+import { GuestOnly } from "../features/auth/GuestOnly";
 import { LoginPage } from "../features/auth/LoginPage";
+import { RegisterPage } from "../features/auth/RegisterPage";
 import { RequireAuth } from "../features/auth/RequireAuth";
 import { UsersPage } from "../features/users/UsersPage";
 
 export const router = createBrowserRouter([
-  { path: "/login", element: <LoginPage /> },
+  {
+    element: <GuestOnly />,
+    children: [
+      { path: "/login", element: <LoginPage /> },
+      { path: "/register", element: <RegisterPage /> },
+    ],
+  },
   {
     element: <RequireAuth />,
     children: [{ path: "/", element: <UsersPage /> }],
