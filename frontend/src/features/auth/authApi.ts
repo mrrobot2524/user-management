@@ -1,4 +1,4 @@
-import { useMutation, useQueryClient } from "@tanstack/react-query";
+import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import { http } from "../../shared/api/http";
 import type { LoginForm, RegisterForm } from "./schemas";
 import { sessionKey } from "./session";
@@ -28,5 +28,13 @@ export function useLogout() {
       queryClient.setQueryData(sessionKey, null);
       queryClient.removeQueries({ queryKey: usersKey });
     },
+  });
+}
+
+export function useEmailConfirmation(token: string) {
+  return useQuery({
+    queryKey: ["email-confirmation", token],
+    queryFn: () => http.post<User>("/auth/confirm-email", { token }),
+    staleTime: Infinity,
   });
 }

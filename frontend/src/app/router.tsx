@@ -5,8 +5,10 @@ import { RegisterPage } from "../features/auth/RegisterPage";
 import { RequireAuth } from "../features/auth/RequireAuth";
 import { UsersPage } from "../features/users/UsersPage";
 import { AppLayout } from "./AppLayout";
+import { ConfirmEmailPage } from "../features/auth/ConfirmEmailPage";
 
 export const router = createBrowserRouter([
+  { path: "/confirm-email", element: <ConfirmEmailPage /> },
   {
     element: <GuestOnly />,
     children: [
