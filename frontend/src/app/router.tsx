@@ -4,6 +4,7 @@ import { LoginPage } from "../features/auth/LoginPage";
 import { RegisterPage } from "../features/auth/RegisterPage";
 import { RequireAuth } from "../features/auth/RequireAuth";
 import { UsersPage } from "../features/users/UsersPage";
+import { AppLayout } from "./AppLayout";
 
 export const router = createBrowserRouter([
   {
@@ -15,7 +16,12 @@ export const router = createBrowserRouter([
   },
   {
     element: <RequireAuth />,
-    children: [{ path: "/", element: <UsersPage /> }],
+    children: [
+      {
+        element: <AppLayout />,
+        children: [{ path: "/", element: <UsersPage /> }],
+      },
+    ],
   },
   { path: "*", element: <Navigate to="/" replace /> },
 ]);
