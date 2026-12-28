@@ -27,7 +27,7 @@ export function ToolbarButton({
             aria-label={label}
             disabled={disabled}
             onClick={onClick}
-            className={`flex h-9 items-center gap-2 rounded border border-muted/50 px-3 hover:bg-ink/5 disabled:pointer-events-none disabled:opacity-40 ${danger ? "text-danger" : "text-accent"}`}
+            className={`flex cursor-pointer  h-9 items-center gap-2 rounded border border-muted/50 px-3 hover:bg-ink/5 disabled:pointer-events-none disabled:opacity-40  ${danger ? "text-danger" : "text-accent"}`}
           >
             {icon}
             {showLabel && label}

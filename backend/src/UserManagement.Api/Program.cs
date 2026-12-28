@@ -18,12 +18,14 @@ await app.Services.MigrateDatabaseAsync();
 app.UseExceptionHandler();
 app.UseStatusCodePages();
 
+app.UseStaticFiles(); 
 app.UseAuthentication();
 app.UseMiddleware<ActiveUserMiddleware>();
 app.UseAuthorization();
 
 app.MapControllers();
 app.MapHealthChecks("/health").AllowAnonymous();
+app.MapFallbackToFile("index.html").AllowAnonymous();  
 
 if (app.Environment.IsDevelopment())
 {
