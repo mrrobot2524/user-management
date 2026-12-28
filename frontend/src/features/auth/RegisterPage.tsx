@@ -1,8 +1,8 @@
 import { zodResolver } from "@hookform/resolvers/zod";
 import { useForm } from "react-hook-form";
 import { Link, useNavigate } from "react-router";
-import { Button } from "../../shared/ui/Button";
-import { TextField } from "../../shared/ui/TextField";
+import { Button } from "@/shared/ui/Button";
+import { TextField } from "@/shared/ui/TextField";
 import { useRegister } from "./authApi";
 import { AuthLayout } from "./AuthLayout";
 import { registerSchema, type RegisterForm } from "./schemas";

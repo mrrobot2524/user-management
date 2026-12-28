@@ -1,5 +1,5 @@
 import { Lock, LockOpen, Trash2, UserRoundX } from "lucide-react";
-import { ToolbarButton } from "../../shared/ui/ToolbarButton";
+import { ToolbarButton } from "@/shared/ui/ToolbarButton";
 import { useUserAction, type User } from "./usersApi";
 
 type UsersToolbarProps = {

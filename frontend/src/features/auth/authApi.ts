@@ -1,8 +1,8 @@
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
-import { http } from "../../shared/api/http";
+import { http } from "@/shared/api/http";
 import type { LoginForm, RegisterForm } from "./schemas";
 import { sessionKey } from "./session";
-import { usersKey, type User } from "../users/usersApi";
+import { usersKey, type User } from "@/features/users/usersApi";
 
 export function useLogin() {
   const queryClient = useQueryClient();

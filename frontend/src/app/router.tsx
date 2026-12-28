@@ -1,11 +1,11 @@
 import { createBrowserRouter, Navigate } from "react-router";
-import { GuestOnly } from "../features/auth/GuestOnly";
-import { LoginPage } from "../features/auth/LoginPage";
-import { RegisterPage } from "../features/auth/RegisterPage";
-import { RequireAuth } from "../features/auth/RequireAuth";
-import { UsersPage } from "../features/users/UsersPage";
+import { GuestOnly } from "@/features/auth/GuestOnly";
+import { LoginPage } from "@/features/auth/LoginPage";
+import { RegisterPage } from "@/features/auth/RegisterPage";
+import { RequireAuth } from "@/features/auth/RequireAuth";
+import { UsersPage } from "@/features/users/UsersPage";
 import { AppLayout } from "./AppLayout";
-import { ConfirmEmailPage } from "../features/auth/ConfirmEmailPage";
+import { ConfirmEmailPage } from "@/features/auth/ConfirmEmailPage";
 
 export const router = createBrowserRouter([
   { path: "/confirm-email", element: <ConfirmEmailPage /> },

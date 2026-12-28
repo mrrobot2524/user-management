@@ -3,8 +3,8 @@ import {
   rowSelectionFeature,
   tableFeatures,
 } from "@tanstack/react-table";
-import { formatDate } from "../../shared/formatDate";
-import { Checkbox } from "../../shared/ui/Checkbox";
+import { formatDate } from "@/shared/formatDate";
+import { Checkbox } from "@/shared/ui/Checkbox";
 import type { User } from "./usersApi";
 import { UserStatusLabel } from "./UserStatusLabel";
 

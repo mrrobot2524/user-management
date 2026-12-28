@@ -1,6 +1,6 @@
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
-import { http } from "../../shared/api/http";
-import { notify } from "../../shared/notifications/notificationStore";
+import { http } from "@/shared/api/http";
+import { notify } from "@/shared/notifications/notificationStore";
 
 export type UserStatus = "unverified" | "active" | "blocked";
 
