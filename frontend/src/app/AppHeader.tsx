@@ -1,5 +1,5 @@
-import { useLogout } from "../features/auth/authApi";
-import { useSession } from "../features/auth/session";
+import { useLogout } from "@/features/auth/authApi";
+import { useSession } from "@/features/auth/session";
 
 export function AppHeader() {
   const session = useSession();

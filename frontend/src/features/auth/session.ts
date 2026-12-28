@@ -1,6 +1,6 @@
 import { useQuery } from "@tanstack/react-query";
-import { ApiError, http } from "../../shared/api/http";
-import type { User } from "../users/usersApi";
+import { ApiError, http } from "@/shared/api/http";
+import type { User } from "@/features/users/usersApi";
 
 export const sessionKey = ["session"];
 
