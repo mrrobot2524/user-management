@@ -1,0 +1,16 @@
+@import "tailwindcss";
+@import "@fontsource-variable/golos-text";
+
+@theme {
+  --font-sans: "Golos Text Variable", sans-serif;
+
+  --color-ink: #22262a;
+  --color-muted: #667078;
+  --color-line: #dfe3e6;
+  --color-accent: #2e5e4e;
+  --color-danger: #a33b2a;
+}
+
+body {
+  @apply bg-white text-ink antialiased;
+}
